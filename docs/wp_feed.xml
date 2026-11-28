@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-11-28</lastBuildDate>
+    <lastBuildDate>2026-11-29</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg" type="image/jpg"/>
+      <description>俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)</description>
+      <pubDate>2026-11-29</pubDate>
+    </item>
     <item>
       <title>捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.RoseIsland_ZH-CN6477140814_UHD.jpg" type="image/jpg"/>
       <description>玫瑰岛航拍图，巴哈马 (© Abstract Aerial Art/Getty Images)</description>
       <pubDate>2026-11-10</pubDate>
-    </item>
-    <item>
-      <title>特里亚纳历史街区，塞维利亚，西班牙 (© Andrzej Rostek/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.TrianaSpain_ZH-CN6329291776_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.TrianaSpain_ZH-CN6329291776_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.TrianaSpain_ZH-CN6329291776_UHD.jpg" type="image/jpg"/>
-      <description>特里亚纳历史街区，塞维利亚，西班牙 (© Andrzej Rostek/Getty Images)</description>
-      <pubDate>2026-11-09</pubDate>
     </item>
   </channel>
 </rss>
