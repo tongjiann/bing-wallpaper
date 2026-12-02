@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-02</lastBuildDate>
+    <lastBuildDate>2026-12-03</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)</title>
+      <link>https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg" type="image/jpg"/>
+      <description>拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)</description>
+      <pubDate>2026-12-03</pubDate>
+    </item>
     <item>
       <title>瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg" type="image/jpg"/>
       <description>中国香港维多利亚港 (© Juan Romero/Cavan Images)</description>
       <pubDate>2026-11-14</pubDate>
-    </item>
-    <item>
-      <title>亚伯拉罕湖，艾伯塔省，加拿大 (© Guang Cao/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.AbrahamCanada_ZH-CN0344365912_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.AbrahamCanada_ZH-CN0344365912_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.AbrahamCanada_ZH-CN0344365912_UHD.jpg" type="image/jpg"/>
-      <description>亚伯拉罕湖，艾伯塔省，加拿大 (© Guang Cao/Getty Images)</description>
-      <pubDate>2026-11-13</pubDate>
     </item>
   </channel>
 </rss>
