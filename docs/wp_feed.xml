@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-01</lastBuildDate>
+    <lastBuildDate>2026-12-02</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg" type="image/jpg"/>
+      <description>瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)</description>
+      <pubDate>2026-12-02</pubDate>
+    </item>
     <item>
       <title>帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)</title>
       <link>https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.AbrahamCanada_ZH-CN0344365912_UHD.jpg" type="image/jpg"/>
       <description>亚伯拉罕湖，艾伯塔省，加拿大 (© Guang Cao/Getty Images)</description>
       <pubDate>2026-11-13</pubDate>
-    </item>
-    <item>
-      <title>北窗，拱门国家公园，莫阿布，犹他州，美国 (© lightphoto/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.NorthWindow_ZH-CN6734579353_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.NorthWindow_ZH-CN6734579353_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.NorthWindow_ZH-CN6734579353_UHD.jpg" type="image/jpg"/>
-      <description>北窗，拱门国家公园，莫阿布，犹他州，美国 (© lightphoto/Getty Images)</description>
-      <pubDate>2026-11-12</pubDate>
     </item>
   </channel>
 </rss>
