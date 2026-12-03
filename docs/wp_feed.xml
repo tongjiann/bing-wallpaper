@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-03</lastBuildDate>
+    <lastBuildDate>2026-12-04</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)</title>
+      <link>https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg" type="image/jpg"/>
+      <description>雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)</description>
+      <pubDate>2026-12-04</pubDate>
+    </item>
     <item>
       <title>拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)</title>
       <link>https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.FirstFrost_ZH-CN2219029557_UHD.jpg" type="image/jpg"/>
       <description>覆霜的红叶杜鹃 (© avoferten/Shutterstock)</description>
       <pubDate>2026-11-15</pubDate>
-    </item>
-    <item>
-      <title>中国香港维多利亚港 (© Juan Romero/Cavan Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.BlueHK_ZH-CN1382345392_UHD.jpg" type="image/jpg"/>
-      <description>中国香港维多利亚港 (© Juan Romero/Cavan Images)</description>
-      <pubDate>2026-11-14</pubDate>
     </item>
   </channel>
 </rss>
