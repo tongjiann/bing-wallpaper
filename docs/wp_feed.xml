@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-05</lastBuildDate>
+    <lastBuildDate>2026-12-06</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg" type="image/jpg"/>
+      <description>俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)</description>
+      <pubDate>2026-12-06</pubDate>
+    </item>
     <item>
       <title>鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.TrailCedars_ZH-CN2670680285_UHD.jpg" type="image/jpg"/>
       <description>雪松林步道，冰川国家公园，蒙大拿州，美国 (© DBushue Photography/Getty Images)</description>
       <pubDate>2026-11-17</pubDate>
-    </item>
-    <item>
-      <title>美国新墨西哥州吉拉悬崖民居国家纪念地 (© Chiara Salvadori/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.GilaCliff_ZH-CN2393001519_UHD.jpg" type="image/jpg"/>
-      <description>美国新墨西哥州吉拉悬崖民居国家纪念地 (© Chiara Salvadori/Getty Images)</description>
-      <pubDate>2026-11-16</pubDate>
     </item>
   </channel>
 </rss>
