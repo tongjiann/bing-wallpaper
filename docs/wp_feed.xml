@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-11</lastBuildDate>
+    <lastBuildDate>2026-12-12</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>一品红植株 (© egiadone/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg" type="image/jpg"/>
+      <description>一品红植株 (© egiadone/Getty Images)</description>
+      <pubDate>2026-12-12</pubDate>
+    </item>
     <item>
       <title>喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_UHD.jpg" type="image/jpg"/>
       <description>蕨类植物的卷曲嫩叶 (© Reza Saputra/Getty Images)</description>
       <pubDate>2026-11-23</pubDate>
-    </item>
-    <item>
-      <title>西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂 (© Tramont_ana/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_UHD.jpg" type="image/jpg"/>
-      <description>西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂 (© Tramont_ana/Getty Images)</description>
-      <pubDate>2026-11-22</pubDate>
     </item>
   </channel>
 </rss>
