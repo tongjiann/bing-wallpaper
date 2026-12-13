@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-13</lastBuildDate>
+    <lastBuildDate>2026-12-14</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)</title>
+      <link>https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg" type="image/jpg"/>
+      <description>暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)</description>
+      <pubDate>2026-12-14</pubDate>
+    </item>
     <item>
       <title>夕阳下的冰岛马 (© Jude Limage/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg" type="image/jpg"/>
       <description>日落观景点，布莱斯峡谷国家公园，犹他州 (© Colin D. Young/Alamy)</description>
       <pubDate>2026-11-25</pubDate>
-    </item>
-    <item>
-      <title>红松鼠，凯恩戈姆斯国家公园，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)</title>
-      <link>https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg" type="image/jpg"/>
-      <description>红松鼠，凯恩戈姆斯国家公园，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)</description>
-      <pubDate>2026-11-24</pubDate>
     </item>
   </channel>
 </rss>
