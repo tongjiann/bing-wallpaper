@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-18</lastBuildDate>
+    <lastBuildDate>2026-12-19</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)</title>
+      <link>https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg" type="image/jpg"/>
+      <description>两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)</description>
+      <pubDate>2026-12-19</pubDate>
+    </item>
     <item>
       <title>韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg" type="image/jpg"/>
       <description>奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)</description>
       <pubDate>2026-11-30</pubDate>
-    </item>
-    <item>
-      <title>俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg" type="image/jpg"/>
-      <description>俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)</description>
-      <pubDate>2026-11-29</pubDate>
     </item>
   </channel>
 </rss>
