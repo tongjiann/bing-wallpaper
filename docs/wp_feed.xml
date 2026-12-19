@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-19</lastBuildDate>
+    <lastBuildDate>2026-12-20</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)</title>
+      <link>https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg" type="image/jpg"/>
+      <description>哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)</description>
+      <pubDate>2026-12-20</pubDate>
+    </item>
     <item>
       <title>两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)</title>
       <link>https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg" type="image/jpg"/>
       <description>帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)</description>
       <pubDate>2026-12-01</pubDate>
-    </item>
-    <item>
-      <title>奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg" type="image/jpg"/>
-      <description>奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)</description>
-      <pubDate>2026-11-30</pubDate>
     </item>
   </channel>
 </rss>
