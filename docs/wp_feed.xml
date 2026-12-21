@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-21</lastBuildDate>
+    <lastBuildDate>2026-12-22</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg" type="image/jpg"/>
+      <description>七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)</description>
+      <pubDate>2026-12-22</pubDate>
+    </item>
     <item>
       <title>梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg" type="image/jpg"/>
       <description>拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)</description>
       <pubDate>2026-12-03</pubDate>
-    </item>
-    <item>
-      <title>瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg" type="image/jpg"/>
-      <description>瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)</description>
-      <pubDate>2026-12-02</pubDate>
     </item>
   </channel>
 </rss>
