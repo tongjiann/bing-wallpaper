@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-23</lastBuildDate>
+    <lastBuildDate>2026-12-24</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg" type="image/jpg"/>
+      <description>圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)</description>
+      <pubDate>2026-12-24</pubDate>
+    </item>
     <item>
       <title>穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg" type="image/jpg"/>
       <description>鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)</description>
       <pubDate>2026-12-05</pubDate>
-    </item>
-    <item>
-      <title>雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)</title>
-      <link>https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg" type="image/jpg"/>
-      <description>雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)</description>
-      <pubDate>2026-12-04</pubDate>
     </item>
   </channel>
 </rss>
