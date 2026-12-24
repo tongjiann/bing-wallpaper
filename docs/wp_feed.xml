@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-24</lastBuildDate>
+    <lastBuildDate>2026-12-25</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)</title>
+      <link>https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg" type="image/jpg"/>
+      <description>冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)</description>
+      <pubDate>2026-12-25</pubDate>
+    </item>
     <item>
       <title>圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg" type="image/jpg"/>
       <description>俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)</description>
       <pubDate>2026-12-06</pubDate>
-    </item>
-    <item>
-      <title>鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg" type="image/jpg"/>
-      <description>鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)</description>
-      <pubDate>2026-12-05</pubDate>
     </item>
   </channel>
 </rss>
