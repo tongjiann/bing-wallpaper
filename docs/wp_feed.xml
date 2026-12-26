@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-26</lastBuildDate>
+    <lastBuildDate>2026-12-27</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg" type="image/jpg"/>
+      <description>北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)</description>
+      <pubDate>2026-12-27</pubDate>
+    </item>
     <item>
       <title>峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg" type="image/jpg"/>
       <description>北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)</description>
       <pubDate>2026-12-08</pubDate>
-    </item>
-    <item>
-      <title>喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)</title>
-      <link>https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg" type="image/jpg"/>
-      <description>喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)</description>
-      <pubDate>2026-12-07</pubDate>
     </item>
   </channel>
 </rss>
