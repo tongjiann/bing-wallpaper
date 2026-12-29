@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-29</lastBuildDate>
+    <lastBuildDate>2026-12-30</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)</title>
+      <link>https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg" type="image/jpg"/>
+      <description>卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)</description>
+      <pubDate>2026-12-30</pubDate>
+    </item>
     <item>
       <title>巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg" type="image/jpg"/>
       <description>喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)</description>
       <pubDate>2026-12-11</pubDate>
-    </item>
-    <item>
-      <title>黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)</title>
-      <link>https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg" type="image/jpg"/>
-      <description>黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)</description>
-      <pubDate>2026-12-10</pubDate>
     </item>
   </channel>
 </rss>
