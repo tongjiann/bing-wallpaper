@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2026-12-30</lastBuildDate>
+    <lastBuildDate>2026-12-31</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg" type="image/jpg"/>
+      <description>跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)</description>
+      <pubDate>2026-12-31</pubDate>
+    </item>
     <item>
       <title>卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)</title>
       <link>https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg" type="image/jpg"/>
       <description>一品红植株 (© egiadone/Getty Images)</description>
       <pubDate>2026-12-12</pubDate>
-    </item>
-    <item>
-      <title>喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg" type="image/jpg"/>
-      <description>喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)</description>
-      <pubDate>2026-12-11</pubDate>
     </item>
   </channel>
 </rss>
