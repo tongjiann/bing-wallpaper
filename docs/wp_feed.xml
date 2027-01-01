@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2027-01-01</lastBuildDate>
+    <lastBuildDate>2027-01-02</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg" type="image/jpg"/>
+      <description>倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)</description>
+      <pubDate>2027-01-02</pubDate>
+    </item>
     <item>
       <title>在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)</title>
       <link>https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg" type="image/jpg"/>
       <description>暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)</description>
       <pubDate>2026-12-14</pubDate>
-    </item>
-    <item>
-      <title>夕阳下的冰岛马 (© Jude Limage/Getty Images)</title>
-      <link>https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg" type="image/jpg"/>
-      <description>夕阳下的冰岛马 (© Jude Limage/Getty Images)</description>
-      <pubDate>2026-12-13</pubDate>
     </item>
   </channel>
 </rss>
