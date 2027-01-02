@@ -3,8 +3,16 @@
   <channel>
     <title>近30日Bing超高清壁纸</title>
     <link>https://cn.bing.com</link>
-    <lastBuildDate>2027-01-02</lastBuildDate>
+    <lastBuildDate>2027-01-03</lastBuildDate>
     <description>Latest Bing Wallpapers</description>
+    <item>
+      <title>图坦卡蒙金棺展件，大埃及博物馆，吉萨，埃及 (© Mohamed el-Shahed/Getty Images)</title>
+      <link>https://cn.bing.com/th?id=OHR.GoldenKing_ZH-CN5495620154_UHD.jpg</link>
+      <enclosure url="https://cn.bing.com/th?id=OHR.GoldenKing_ZH-CN5495620154_UHD.jpg" type="image/jpeg"/>
+      <enclosure url="https://cn.bing.com/th?id=OHR.GoldenKing_ZH-CN5495620154_UHD.jpg" type="image/jpg"/>
+      <description>图坦卡蒙金棺展件，大埃及博物馆，吉萨，埃及 (© Mohamed el-Shahed/Getty Images)</description>
+      <pubDate>2027-01-03</pubDate>
+    </item>
     <item>
       <title>倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)</title>
       <link>https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_UHD.jpg</link>
@@ -156,14 +164,6 @@
       <enclosure url="https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg" type="image/jpg"/>
       <description>圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)</description>
       <pubDate>2026-12-15</pubDate>
-    </item>
-    <item>
-      <title>暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)</title>
-      <link>https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg</link>
-      <enclosure url="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg" type="image/jpeg"/>
-      <enclosure url="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg" type="image/jpg"/>
-      <description>暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)</description>
-      <pubDate>2026-12-14</pubDate>
     </item>
   </channel>
 </rss>
